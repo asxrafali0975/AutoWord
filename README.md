@@ -1,4 +1,4 @@
-# Word Table Automation Utility
+# AutoWord - Word Table Automation 
 
 A Python automation utility built to eliminate repetitive manual document formatting work.
 
